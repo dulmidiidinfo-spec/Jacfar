@@ -1,0 +1,188 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  background: #f9fafb;
+  color: #1f2937;
+}
+
+/* NAVBAR */
+.navbar {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  padding: 20px 40px;
+  background: #0f172a;
+}
+
+.logo {
+  color: #facc15;
+}
+
+.navbar nav {
+  justify-self: end;
+}
+
+.navbar a {
+  color: #e5e7eb;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+/* HERO */
+.hero {
+  min-height: 90vh;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 60px;
+  padding: 80px 40px;
+  align-items: center;
+}
+
+.hero img {
+  width: 100%;
+  border-radius: 25px;
+}
+
+.btn {
+  background: #f97316;
+  color: white;
+  padding: 14px 32px;
+  border-radius: 30px;
+  text-decoration: none;
+}
+
+/* MENU */
+.menu {
+  padding: 100px 40px;
+  text-align: center;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.menu-grid img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+/* ABOUT */
+.about {
+  background: #fff7ed;
+  padding: 100px 40px;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 60px;
+  align-items: center;
+}
+
+.about img {
+  width: 100%;
+  border-radius: 25px;
+}
+
+/* SUPPORT */
+.support {
+  padding: 100px 40px;
+  text-align: center;
+}
+
+.support-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+}
+
+.support-card {
+  background: #f8fafc;
+  padding: 25px;
+  border-radius: 22px;
+}
+
+.support-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+/* CONTACT */
+.contact {
+  padding: 100px 40px;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 60px;
+  align-items: center;
+}
+
+.contact img {
+  width: 100%;
+  border-radius: 25px;
+}
+
+.contact-form {
+  background: white;
+  padding: 40px;
+  border-radius: 25px;
+  display: grid;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+}
+
+.contact-form button {
+  background: #f97316;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+/* FOOTER */
+.footer {
+  background: #0b1220;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero,
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .navbar {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .navbar nav {
+    justify-self: center;
+  }
+}
